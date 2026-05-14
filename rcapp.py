@@ -7,7 +7,7 @@ from io import BytesIO
 st.set_page_config(page_title="RC Risk Monitor", layout="wide")
 
 st.title("RC Risk Monitor")
-st.write("Enter one or more ISIN codes to retrieve product data from Leonteq.")
+
 
 isin_input = st.text_area(
     "Enter ISIN codes separated by commas",
